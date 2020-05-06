@@ -14,12 +14,11 @@ Here are some ideas and notes on what we should do to get started. Feel free to 
 * Set up template for weekly reports (should include: summary of weekly deliverables, link to GitHub milestone, whether milestone has been completed, some reflection on what worked well, what didn't and how much time you spent for different tasks)
 * Agree on code style, make sure you can easily ensure that you follow it (IDE settings)
 
-### Community:
+## Community
 * @aadesh, I know you've opened the PR on the MLJ repo, have you also introduced yourself on the MLJ and Julia slack channel? It's important to connect with other GSoC students and the community and see if any other people are interested in machine learning with time series, they may have good ideas on where to start, see e.g. [this issue](https://github.com/alan-turing-institute/sktime/issues/252) that was posted on sktime, feel free to comment on it and link it to our new repo. 
 * Accept Code of Conduct (CoC) and add it to the repo, not sure if MLJ has one, otherwise I propose to follow [sktime's CoC](https://github.com/alan-turing-institute/sktime/blob/master/CODE_OF_CONDUCT.md), please adapt where necessary
 
-
-### Tentative milestones
+## Tentative milestones
 * Please set them up on GitHub as [milestones](https://github.com/alan-turing-institute/MLJTime/milestones), so that we can edit/update them there
 * agree on time frame for completing them
 
