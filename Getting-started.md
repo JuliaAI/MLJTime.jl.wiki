@@ -5,7 +5,7 @@ Here are some ideas and notes on what we should do to get started. Feel free to 
 * Chat on slack, feel welcome to ask any questions, I'm online most of the days
 * Technical discussions on GitHub ("communication is documentation"),
 * Agree on where to publish blog posts (medium.com?, Julia website?)
-* @aadesh, could you share your rough availability or work plan with us (privately via email/slack), e.g. do you have any exams in the next few months or any other foreseeable things that you need to do? You're expected to work 30-40h per week. 
+* @aadesh, could you share your rough availability or work plan with us (privately via email/slack), e.g. do you have any exams in the next few months or any other foreseeable things that you need to do? You're expected to work 30-40h per week :-)
 * In the summer, we'll have the chance to give feedback via the student and mentor evaluations.
 
 ## Technical workflow
