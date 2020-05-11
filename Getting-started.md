@@ -7,7 +7,7 @@ Here are some ideas and notes on what we should do to get started. Feel free to 
 * Blog posts will be hosted over [here.](https://nextjournal.com/aa25desh)
 * Student is available throught the summer except 15 days due to exams.
 * In the summer, we'll have the chance to give feedback via the student and mentor evaluations.
-* Set up weekly meeting.
+* Set up weekly meeting: Mon, 2pm UK time
 
 ## Technical workflow
 * Agree on rough git workflow (branches, commit conventions, PRs, etc), see this [website](https://www.atlassian.com/git/tutorials/comparing-workflows) for an overview 
