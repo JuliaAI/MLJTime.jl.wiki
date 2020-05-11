@@ -17,4 +17,4 @@ Contributors: @aa25desh, @mloning
 
 ## Wrapping sktime
 
-## Re-implemeting algorithms
+## Re-implemeting algorithms
