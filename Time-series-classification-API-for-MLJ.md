@@ -14,3 +14,7 @@ Contributors: @aa25desh, @mloning
 * discuss advantages/disadvantages
 
 ## Loading Python models into Julia
+
+## Wrapping sktime
+
+## Re-implemeting algorithms
