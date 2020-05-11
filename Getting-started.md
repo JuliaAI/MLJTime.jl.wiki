@@ -5,7 +5,7 @@ Here are some ideas and notes on what we should do to get started. Feel free to 
 * Chat on slack, feel welcome to ask any questions, I'm online most of the days
 * Technical discussions on GitHub ("communication is documentation"),
 * Blog posts will be hosted over [here.](https://nextjournal.com/aa25desh)
-* Student is available throught the summer except 15 days due to exams.
+* Student is available throughout the summer except 15 days due to exams (exact times tbc due to lockdown)
 * In the summer, we'll have the chance to give feedback via the student and mentor evaluations.
 * Set up weekly meeting: Mon, 2pm UK time
 
