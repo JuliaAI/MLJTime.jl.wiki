@@ -1,1 +1,16 @@
 Contributors: @aa25desh, @mloning
+
+# Introduction
+* quick overview, intro to time series classification, with 2-3 examples
+* why do we want to do this with MLJ
+
+# Table of Contents
+
+# Key concepts and questions
+
+## Data container
+* discuss requirements
+* discuss different options we have
+* discuss advantages/disadvantages
+
+## Loading Python models into Julia
