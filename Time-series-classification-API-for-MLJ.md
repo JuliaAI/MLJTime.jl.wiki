@@ -13,6 +13,11 @@ Contributors: @aa25desh, @mloning
 * discuss different options we have
 * discuss advantages/disadvantages
 
+## Time series classifier model interface
+* fit
+* predict
+* hyper-parameters interface
+
 ## Loading Python models into Julia
 
 ## Wrapping sktime
