@@ -12,7 +12,7 @@ Here are some ideas and notes on what we should do to get started. Feel free to 
 ## Technical workflow
 * Agree on rough git workflow (branches, commit conventions, PRs, etc), see this [website](https://www.atlassian.com/git/tutorials/comparing-workflows) for an overview 
 * Share files in Google Drive folder "GSOC2020-Time"
-* Set up template for weekly reports (should include: summary of weekly deliverables, link to GitHub milestone, whether milestone has been completed, some reflection on what worked well, what didn't and how much time you spent for different tasks)
+* Set up template for weekly reports (should include: summary of weekly deliverables, link to GitHub milestone, whether milestone has been completed, some reflection on what worked well, what didn't and how much time you spent for different tasks): [weekly reports](https://github.com/aa25desh/GSoC-20)
 * We agree on [Blue](https://github.com/invenia/BlueStyle#global-variables) code style, make sure you can easily ensure that you follow it (IDE settings)
 
 ## Community
