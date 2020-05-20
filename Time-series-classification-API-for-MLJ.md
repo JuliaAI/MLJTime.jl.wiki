@@ -41,16 +41,16 @@ Ex2
 
 ### Different options
 
-- TimeArray
+- TimeSeries
   - Pros
     - Support for NaN value.
     - Indexing follows common semantics & Checks the sequence of the data.
     - Common transformation of time series data involves lagging, leading,
       calculating change, windowing operations, and aggregation operations.
   - Cons
-    - Struct Immutable so in-place operations are not possible.
+    - TimeArray struct is immutable so in-place operations are not possible.
     - Supports equal length of data only.
-    - Save and load of data set is not supported properly.
+    - Save and load operations are not supported properly.
     - The type of value must be the same.
 
 - JuliaDB
@@ -59,7 +59,7 @@ Ex2
     - Saving results and operation over data, support for missing & NaN values.
     - Interface online datasets. eg. MySQL
   - Cons
-    - Pkg is quite large.  
+    - JuliaDB pkg is quite large.  
 
 ## Model interface
 * fit
