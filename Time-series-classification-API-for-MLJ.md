@@ -11,6 +11,11 @@ Ex1
 * The GunPoint problem contains univariate tracking data of actor's wrists as they either take a prop gun from a holster, point it, and return it to the holster, or they simply mime the action without the prop. The classification problem is to detect whether a motion trace is a case of a gun or no gun.
     Section of the TS where an actor returns the gun to the holster; Is discriminatory because if the gun prop is present then the actor's hand stops suddenly, but if the prop is not present, the actor's hand will not stop abruptly and will subtly continue past their waist due to inertia.
 
+Ex2
+* The series Cricket X, Y and Z are accelerometer data (in three dimensions) taken from actors performing cricket gestures. The five classes are different umpire signals: Dead Ball,
+  Four, Last Hour Leg Bye, Out, Penalty Runs. Two accelerometers orthogonal to each other,
+  thus acceleration is measured in 3D space. The accelerometers are housed in a small wristwatch sized enclosure worn in the form of a wrist band. Taken together the data is a multivariate time series classification problem.
+
 ## We are taking MLJ's approach to have a unified interface for TS.
 
 # Table of Contents
@@ -26,9 +31,35 @@ Ex1
 * Should we support a sparse matrix?
 
 ## Data container
-* discuss requirements
-* discuss different options we have
-* discuss advantages/disadvantages
+
+### Requirements
+
+- A single time series as well as multiple i.i.d. instances of time series.
+- Time heterogeneous data where time indices vary across instances and/or variables.
+- keep track of the index of series.
+- handle type-heterogeneous data. 
+
+### Different options
+
+- TimeArray
+  - Pros
+    - Support for NaN value.
+    - Indexing follows common semantics & Checks the sequence of the data.
+    - Common transformation of time series data involves lagging, leading,
+      calculating change, windowing operations, and aggregation operations.
+  - Cons
+    - Struct Immutable so in-place operations are not possible.
+    - Supports equal length of data only.
+    - Save and load of data set is not supported properly.
+    - The type of value must be the same.
+
+- JuliaDB
+  - Pros
+    - Ability to perform a basic operation over extended types eg. Join, Select, Reshape.
+    - Saving results and operation over data, support for missing & NaN values.
+    - Interface online datasets. eg. MySQL
+  - Cons
+    - Pkg is quite large.  
 
 ## Model interface
 * fit
